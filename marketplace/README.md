@@ -2,6 +2,9 @@
 
 `deepseek-harness-market`（dsh-market）展示的目录来自 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)。收录一个插件的方式是向该仓库提交一个 PR，新增下面这一个文件：
 
+**已提交的收录 PR**：<https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/28482>（状态以 GitHub 页面为准）
+
+
 ```
 data/plugins/gunian2022__deepseek-plugin-AI-company.yml
 ```
