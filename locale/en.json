@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AI Company",
+    "description": "Run your own virtual AI company inside DeepSeek Harness. Create positions, hire employee agents as visible sessions, set monthly token salaries and a company budget, assign objectives, and let a CEO agent run a periodic company loop that delegates objectives to employees and reports status. Token usage (new input + output + cache writes, excluding cache hits) is metered from session usage into a company ledger; when the monthly budget is spent the plugin interrupts running sessions and pauses dispatch. Single hires above 20% of the monthly budget and all firings go through owner approval. Data lives in AI-Company/ under the default workspace.",
+    "detail": "docs/DETAIL.md"
+  }
+}
